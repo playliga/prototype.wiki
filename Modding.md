@@ -21,23 +21,7 @@ cp databases\save_0.db custom\databases\save_0.db
 
 Launch SQLite Browser and open up the custom root save that you just created.
 
-Once the database loads, click on the "Browse Data" tab and switch to the "Team" table by using the "Table" dropdown.
-
-| <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams.png" /> |
-| :-------------------------------------------------------------------------------------------: |
-
-This will give you a table view of the team's table and familiarize yourself with the structure.
-
-Each team belongs to a country which in turn belongs to a continent which in turn belongs to a federation.
-
-In LIGA Esports Manager, there are two main federations which all teams are grouped under:
-
-- Electronic Sports Americas (`id=1`)
-- Electronic Sports Europa (`id=2`)
-
-If you'd like to edit just the teams that are under one federation you can run a custom SQL query to do so.
-
-Click on the "Execute SQL" tab right next to the "Browse Data" tab and paste the following query.
+Once the database loads, click on the "Execute SQL" tab and paste the following query.
 
 ```sql
 SELECT t.*
@@ -50,6 +34,17 @@ WHERE f.id = 1;
 
 | <img width="100%" height="auto" alt="modding teams sql" src="./assets/modding-teams-sql.png" /> |
 | :---------------------------------------------------------------------------------------------: |
+
+This will give you a table view of the team's tabular data.
+
+Each team belongs to a country (`countryId`) which in turn belongs to a continent which in turn belongs to a federation.
+
+In LIGA Esports Manager, there are two main federations which all teams are grouped under:
+
+- Electronic Sports Americas (`id=1`)
+- Electronic Sports Europa (`id=2`)
+
+You can edit the query above to filter teams by a different federation. Change the last line to `f.id = 2` and re-run the query either by clicking the "Play" icon or pressing `ctrl+enter`.
 
 # Player Names
 
