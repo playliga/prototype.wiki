@@ -44,7 +44,27 @@ In LIGA Esports Manager, there are two main federations which all teams are grou
 - Electronic Sports Americas (`id=1`)
 - Electronic Sports Europa (`id=2`)
 
-You can edit the query above to filter teams by a different federation. Change the last line to `f.id = 2` and re-run the query either by clicking the "Play" icon or pressing `ctrl+enter`.
+You can edit the query to filter teams by a different federation or even sort the teams by their "prestige" level.
+
+```sql
+SELECT t.*
+FROM Team t
+JOIN Country c ON t.countryId = c.id
+JOIN Continent co ON c.continentId = co.id
+JOIN Federation f on co.federationId = f.id
+WHERE f.id = 1
+ORDER BY prestige DESC;
+```
+
+The higher a team's prestige, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a prestige level of `4`.
+
+| Division     | Prestige |
+| ------------ | -------- |
+| Open         | 0        |
+| Intermediate | 1        |
+| Main         | 2        |
+| Advanced     | 3        |
+| Premier      | 4        |
 
 # Player Names
 
