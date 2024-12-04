@@ -21,19 +21,10 @@ cp databases\save_0.db custom\databases\save_0.db
 
 Launch SQLite Browser and open up the custom root save that you just created.
 
-Once the database loads, click on the "Execute SQL" tab and paste the following query.
+Once the database loads, click on the "Browse Data" tab and switch to the "Team" table by using the "Table" dropdown.
 
-```sql
-SELECT t.*
-FROM Team t
-JOIN Country c ON t.countryId = c.id
-JOIN Continent co ON c.continentId = co.id
-JOIN Federation f on co.federationId = f.id
-WHERE f.id = 1;
-```
-
-| <img width="100%" height="auto" alt="modding teams sql" src="./assets/modding-teams-sql.png" /> |
-| :---------------------------------------------------------------------------------------------: |
+| <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams.png" /> |
+| :-------------------------------------------------------------------------------------------: |
 
 This will give you a table view of the team's tabular data.
 
@@ -43,18 +34,6 @@ In LIGA Esports Manager, there are two main federations which all teams are grou
 
 - Electronic Sports Americas (`id=1`)
 - Electronic Sports Europa (`id=2`)
-
-You can edit the query to filter teams by a different federation or even sort the teams by their "prestige" level.
-
-```sql
-SELECT t.*
-FROM Team t
-JOIN Country c ON t.countryId = c.id
-JOIN Continent co ON c.continentId = co.id
-JOIN Federation f on co.federationId = f.id
-WHERE f.id = 1
-ORDER BY prestige DESC;
-```
 
 The higher a team's prestige, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a prestige level of `4`.
 
