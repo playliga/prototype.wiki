@@ -17,7 +17,7 @@ mkdir custom\databases
 cp databases\save_0.db custom\databases\save_0.db
 ```
 
-# Team Logos
+# Team Names
 
 Launch SQLite Browser and open up the custom root save that you just created.
 
@@ -26,10 +26,10 @@ Once the database loads, click on the "Browse Data" tab and switch to the "Team"
 | <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams.png" /> |
 | :-------------------------------------------------------------------------------------------: |
 
-# Team Names
+# Player Names
 
 TBD
 
-# Player Names
+# Team Logos
 
 TBD
