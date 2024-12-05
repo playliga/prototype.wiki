@@ -65,7 +65,28 @@ TBD
 
 # Team Logos
 
-TBD
+Adding custom team logos works very much the same way as modding the team names.
+
+The first thing to do is to create a "blazonry" folder within the app's "custom" folder.
+
+Run the following in a PowerShell terminal window.
+
+```powershell
+cd $env:APPDATA'\LIGA Esports Manager'
+mkdir custom\blazonry
+```
+
+Now place your custom logos within the `custom\blazonry` folder.
+
+Launch SQLite Browser and open up the custom root save created in the [previous step](#creating-the-root-save).
+
+Once the database loads, click on the "Browse Data" tab and switch to the "Team" table by using the "Table" dropdown.
+
+To change a team's logo, double click on the blazon field to open up the editor and change the path to your custom logo:
+
+```bash
+custom://blazonry/compLexity.svg
+```
 
 # Federations
 
