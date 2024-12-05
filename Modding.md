@@ -88,6 +88,8 @@ To change a team's logo, double click on the blazon field to open up the editor 
 custom://blazonry/compLexity.svg
 ```
 
+Once you're happy with the changes, click on "Apply" and then "Write Changes".
+
 # Federations
 
 In LIGA Esports Manager every team is part of one of two federations.
