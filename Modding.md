@@ -45,6 +45,13 @@ For example, to display only the teams in the Premier division, type in `=4` in 
 | <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams-filter.png" /> |
 | :--------------------------------------------------------------------------------------------------: |
 
+To change a team's name, double click on the name field to open up the editor and change their name.
+
+Once you're happy with the changes, click on "Apply" and then "Write Changes".
+
+| <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams-save.png" /> |
+| :------------------------------------------------------------------------------------------------: |
+
 # Player Names
 
 TBD
