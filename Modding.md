@@ -38,7 +38,7 @@ In LIGA Esports Manager, there are 5 divisions that teams are grouped into. The 
 | Advanced     | 3        |
 | Premier      | 4        |
 
-By clicking on the "prestige" column, you can sort the team's by highest prestige to lowest. You can also filter by prestige by typing the prestige number you'd like to filter by in the textbox below the column header.
+Clicking on the "prestige" column sorts the teams from highest to lowest prestige. You can also filter teams by a specific prestige value by entering the desired number in the textbox beneath the column header.
 
 For example, if you'd like to display only the teams in the Premier division, you'd type in `4` in the prestige column filter textbox.
 
