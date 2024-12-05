@@ -848,7 +848,7 @@ When making changes to the database, such as when changing the country of a team
               <th>Name</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody valign="top">
             <tr>
               <td>4</td>
               <td>Antigua and Barbuda</td>
