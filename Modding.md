@@ -28,14 +28,7 @@ Once the database loads, click on the "Browse Data" tab and switch to the "Team"
 
 This will give you a table view of the team's tabular data.
 
-Each team belongs to a country (`countryId`) which in turn belongs to a continent which in turn belongs to a federation.
-
-In LIGA Esports Manager, there are two main federations which all teams are grouped under:
-
-- Electronic Sports Americas (`id=1`)
-- Electronic Sports Europa (`id=2`)
-
-The higher a team's prestige, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a prestige level of `4`.
+In LIGA Esports Manager, there are 5 divisions that teams are grouped into. The higher a team's prestige, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a prestige level of `4`.
 
 | Division     | Prestige |
 | ------------ | -------- |
@@ -44,6 +37,8 @@ The higher a team's prestige, the better. So if you would like to modify just th
 | Main         | 2        |
 | Advanced     | 3        |
 | Premier      | 4        |
+
+By clicking on the "prestige" column, you can sort the team's by highest prestige to lowest.
 
 # Player Names
 
