@@ -52,6 +52,11 @@ Once you're happy with the changes, click on "Apply" and then "Write Changes".
 | <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams-save.png" /> |
 | :------------------------------------------------------------------------------------------------: |
 
+> [!CAUTION]
+> Do not move team's from their original [federation](#federations).
+> So for example, you can move a team from USA to Brazil but not from USA to Sweden, as they are in two different federations.
+> Please refer to the [federations](#federations) section below for a list of country IDs and their federation.
+
 # Player Names
 
 TBD
