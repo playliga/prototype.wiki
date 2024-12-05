@@ -59,6 +59,22 @@ In LIGA Esports Manager every team is part of one of two federations.
 
 When making changes to the database, such as when changing the country of a team, it is important to keep the balance of the Federations and only re-assign a country within the same Federation.
 
+You can run the following query directly in SQLite Browser to get the list of countries within a federation or use the table below.
+
+```sql
+SELECT
+    c.id AS countryId,
+    c.name AS countryName
+FROM
+    Country c
+JOIN
+    Continent co ON c.continentId = co.id
+JOIN
+    Federation f ON co.federationId = f.id
+WHERE
+    f.name = 'Electronic Sports Europa';
+```
+
 <table>
   <thead>
     <tr>
