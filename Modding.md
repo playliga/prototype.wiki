@@ -1,9 +1,9 @@
 > [!IMPORTANT]
-> Before starting, make sure to download [SQLite Browser](https://sqlitebrowser.org/).
+> Before you begin, ensure you have [SQLite Browser](https://sqlitebrowser.org/) installed on your computer.
 
-It is possible to change team and player names, as well as team logos using a visual database editor.
+It is possible to change team and player names using a visual database editor such as SQLite Browser.
 
-It enables you to modify the "root save" that LIGA Esports Manager uses when creating new saves.
+It allows you to customize the "root save" database, which LIGA Esports Manager uses as the foundation for generating new game saves.
 
 # Creating the Root Save
 
