@@ -840,7 +840,6 @@ When making changes to the database, such as when changing the country of a team
           </tbody>
         </table>
       </td>
-
       <td>
         <table role="table">
           <thead>
