@@ -13,8 +13,8 @@ Run the following in a PowerShell terminal window.
 
 ```powershell
 cd $env:APPDATA'\LIGA Esports Manager'
-mkdir custom\databases
-cp databases\save_0.db custom\databases\save_0.db
+mkdir custom\saves
+cp saves\save_0.db custom\saves\save_0.db
 ```
 
 # Team Names
