@@ -3,11 +3,28 @@
 
 It is possible to change team and player names using a visual database editor such as SQLite Browser.
 
-It allows you to customize the "root save" database, which LIGA Esports Manager uses as the foundation for generating new game saves.
+You can choose to modify your _current_ save or the "root save" database, which LIGA Esports Manager uses as the foundation for generating new game saves.
 
-# Creating the Root Save
+# Modifying the Correct Save
 
-The first thing to do is to create a copy of the "root save" and place it in the app's `custom` folder.
+## Current Save
+
+This method will only affect your current save and not future saves.
+
+Your current save is located in:
+
+```bash
+%APPDATA%\LIGA Esports Manager\saves\save_1.db
+```
+
+The number increases with each additional save.
+
+## Root Save
+
+> [!NOTE]
+> This is the recommended method.
+
+This method will not affect your _current_ save but will ensure new and subsequent saves will automatically include your modificatons.
 
 Run the following in a PowerShell terminal window.
 
@@ -26,7 +43,7 @@ cp saves\save_0.db custom\saves\save_0.db
 >
 > Please refer to the [federations](#federations) section below for a list of country IDs and their federation.
 
-Launch SQLite Browser and open up the custom root save that you just created.
+Launch SQLite Browser and open up the save of your choosing.
 
 Once the database loads, click on the "Browse Data" tab and switch to the "Team" table by using the "Table" dropdown.
 
@@ -78,7 +95,7 @@ mkdir custom\blazonry
 
 Now place your custom logos within the `custom\blazonry` folder.
 
-Launch SQLite Browser and open up the custom root save created in the [previous step](#creating-the-root-save).
+Launch SQLite Browser and open up the custom save created in the [previous step](#modifying-the-correct-save).
 
 Once the database loads, click on the "Browse Data" tab and switch to the "Team" table by using the "Table" dropdown.
 
