@@ -34,6 +34,12 @@ mkdir custom\saves
 cp saves\save_0.db custom\saves\save_0.db
 ```
 
+In the next step you will be modifying the custom save you've just created:
+
+```bash
+%APPDATA%\LIGA Esports Manager\custom\saves\save_0.db
+```
+
 # Team Names
 
 > [!CAUTION]
