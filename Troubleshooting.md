@@ -1,6 +1,8 @@
 ## Windows 11 Insider Preview
 
-Due to compatibility issues with this version of Windows, launching Counter-Strike from within the app is not supported.
+There are known issues launching Counter-Strike from within the app on this version of Windows.
+
+Due to this compatibility issues this version of Windows is not supported.
 
 ## Game Not Detected
 
