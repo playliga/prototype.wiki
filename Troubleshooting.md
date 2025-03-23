@@ -2,7 +2,7 @@
 
 There are known issues launching Counter-Strike from within the app on this version of Windows.
 
-Due to this compatibility issues this version of Windows is not supported.
+Due to this compatibility issue, this Windows version is not supported.
 
 ## Game Not Detected
 
