@@ -11,3 +11,9 @@ The app automatically detects the path to Steam and your installed games as repo
 However, Steam may not immediately recognize newly installed games. To resolve this, try restarting Steam and then the app.
 
 Alternatively, it's possible to manually specify the path to Steam and your game's library (if it is in another partition) from the app's settings page.
+
+## No Scheduled Matches
+
+In rare cases, starting a new career may result in no scheduled matches.
+
+Unfortunately, the only workaround is to delete the career and start a new one.
