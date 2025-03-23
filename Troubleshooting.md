@@ -1,9 +1,3 @@
-## Windows 11 Insider Preview
-
-There are known issues launching Counter-Strike from within the app on this version of Windows.
-
-Due to this compatibility issue, this Windows version is not supported.
-
 ## Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
@@ -17,3 +11,9 @@ Alternatively, it's possible to manually specify the path to Steam and your game
 In rare cases, starting a new career may result in no scheduled matches.
 
 Unfortunately, the only workaround is to delete the career and start a new one.
+
+## Windows 11 Insider Preview
+
+There are known issues launching Counter-Strike from within the app on this version of Windows.
+
+Due to this compatibility issue, this Windows version is not supported.
