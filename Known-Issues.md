@@ -7,7 +7,7 @@ As a result, this version of Windows is not supported.
 ## Game Not Detected
 
 > [!NOTE]
-> This issue is being tracked in [#243](https://github.com/playliga/application/issues/243)
+> This issue is being tracked in [#243](https://github.com/playliga/application/issues/243).
 
 The app tries to auto-detect the path to Steam and your installed games, as reported by Steam.
 
