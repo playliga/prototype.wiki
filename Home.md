@@ -4,7 +4,7 @@ The world's first Esports simulator for Counter-Strike where you can play your m
 
 ## Features
 
-- CS:GO, CS1.6, CS:CZ and CS:S are supported.
+- **All major versions of Counter-Strike are supported!**
 - The app launches Counter-Strike and connects you to a local server.
 - Then it adds the teams and players to the server as bots with their customized names and stats, according to how they exist within the app.
 - You can train your team to gain an edge over your opponents. The app will automatically adjust the bot difficulty to reflect these stat changes.
