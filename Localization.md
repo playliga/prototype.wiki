@@ -22,7 +22,7 @@ For example, use `es` for Spanish, `fr` for French, or `pt` for Portuguese.
 
 The next step is to download the English translation files, which will serve as the foundation for the new translations.
 
-Run the following commands to get set up.
+Run the following commands in a PowerShell terminal window to get set up.
 
 ```powershell
 mkdir locale/en
@@ -37,6 +37,8 @@ Invoke-WebRequest -Uri "$url/en/templates.ts" -OutFile locale/en/templates.ts
 > Replace `<code>` with your language code, such as `es`, `fr`, `pt`, etc.
 
 Now that the templates have been downloaded, rename them using the target language code.
+
+Run the following in a PowerShell terminal window.
 
 ```powershell
 mv locale/en locale/<code>
