@@ -70,7 +70,7 @@ Keys such as `windows`, `addComment`, or `myReportedIssues` must stay exactly as
 
 Below is an example of what an English to Spanish translation would look like:
 
-```json
+```ts
 // english
 {
   "windows": {
