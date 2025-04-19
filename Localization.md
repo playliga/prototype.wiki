@@ -26,7 +26,7 @@ Run the following commands in a PowerShell terminal window to get set up.
 
 ```powershell
 mkdir locale/en
-$url = "https://github.com/playliga/application/raw/refs/heads/main/src/locale"
+$url = "https://github.com/playliga/prototype/raw/refs/heads/main/src/locale"
 Invoke-WebRequest -Uri "$url/en/translations.json" -OutFile locale/en/translations.json
 Invoke-WebRequest -Uri "$url/en/templates.ts" -OutFile locale/en/templates.ts
 ```
