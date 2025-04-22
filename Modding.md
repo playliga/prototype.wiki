@@ -58,19 +58,19 @@ Once the database loads, click on the "Browse Data" tab and switch to the "Team"
 
 This will give you a table view of the team's tabular data.
 
-In LIGA Esports Manager, there are 5 divisions that teams are grouped into. The higher a team's prestige, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a prestige level of `4`.
+In LIGA Esports Manager, there are 5 divisions that teams are grouped into. The higher a team's tier, the better. So if you would like to modify just the team names in the Premier division, you would only modify the teams with a tier level of `4`.
 
-| Division     | Prestige |
-| ------------ | -------- |
-| Open         | 0        |
-| Intermediate | 1        |
-| Main         | 2        |
-| Advanced     | 3        |
-| Premier      | 4        |
+| Division     | Tier |
+| ------------ | ---- |
+| Open         | 0    |
+| Intermediate | 1    |
+| Main         | 2    |
+| Advanced     | 3    |
+| Premier      | 4    |
 
-Clicking on the "prestige" column sorts the teams from highest to lowest prestige. You can also filter teams by a specific prestige value by entering the desired number in the textbox beneath the column header.
+Clicking on the "tier" column sorts the teams from highest to lowest tier. You can also filter teams by a specific tier value by entering the desired number in the textbox beneath the column header.
 
-For example, to display only the teams in the Premier division, type in `=4` in the filter textbox under the prestige column header.
+For example, to display only the teams in the Premier division, type in `=4` in the filter textbox under the tier column header.
 
 | <img width="100%" height="auto" alt="modding teams table" src="./assets/modding-teams-filter.png" /> |
 | :--------------------------------------------------------------------------------------------------: |
