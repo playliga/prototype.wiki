@@ -1,3 +1,12 @@
+## CS2 Cannot Join Matchmaking
+
+| <img width="100%" height="auto" alt="cs2 vac" src="./assets/troubleshooting-vac.png" /> |
+| :-------------------------------------------------------------------------------------: |
+
+This issue is usually caused by quitting out of CS2 before finishing your matches in the app. Since the app was not able to clean up the VPK it generates that contains the custom bot names and difficulties.
+
+The simple fix is to revalidate your files and you'll be able to join matchmaking again.
+
 ## Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
