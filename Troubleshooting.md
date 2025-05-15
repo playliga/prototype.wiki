@@ -1,4 +1,4 @@
-## CS2 Cannot Join Matchmaking
+# CS2 Cannot Join Matchmaking
 
 | <img width="100%" height="auto" alt="cs2 vac" src="./assets/troubleshooting-vac.png" /> |
 | :-------------------------------------------------------------------------------------: |
@@ -7,7 +7,7 @@ This issue is usually caused by quitting out of CS2 before finishing your matche
 
 The simple fix is to revalidate your files and you'll be able to join matchmaking again.
 
-## Game Not Detected
+# Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
 
@@ -15,13 +15,22 @@ However, Steam may not immediately recognize newly installed games. To resolve t
 
 Alternatively, it's possible to manually specify the path to Steam and your game's library (if it is in another partition) from the app's settings page.
 
-## No Scheduled Matches
+# Installation has Failed
+
+| <img width="100%" height="auto" alt="cs2 vac" src="./assets/troubleshooting-install.png" /> |
+| :-----------------------------------------------------------------------------------------: |
+
+Please try disabling Antivirus software as it may be blocking the application installer from functioning correctly.
+
+Since the app is not signed yet (it's pricey) this may trigger some Antivirus software.
+
+# No Scheduled Matches
 
 In rare cases, starting a new career may result in no scheduled matches.
 
 Unfortunately, the only workaround is to delete the career and start a new one.
 
-## Windows 11 Insider Preview
+# Windows 11 Insider Preview
 
 There are known issues launching Counter-Strike from within the app on this version of Windows.
 
