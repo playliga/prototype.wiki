@@ -7,6 +7,21 @@ This issue is usually caused by quitting out of CS2 before finishing your matche
 
 The simple fix is to revalidate your files and you'll be able to join matchmaking again.
 
+# CS2 Missing Bots
+
+| <img width="100%" height="auto" alt="cs2 bots" src="./assets/troubleshooting-bots.png" /> |
+| :---------------------------------------------------------------------------------------: |
+
+CS2 is still kind of buggy so a few things may not work correctly.
+
+Occasionally, your matches may be missing bots for which there is a quick workaround.
+
+Open up the dev console (`~`) and type in the following command.
+
+```bash
+exec liga-bots
+```
+
 # Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
