@@ -1174,13 +1174,24 @@ WHERE
 
 # Publishing
 
+| <img width="100%" height="auto" alt="modding cli" src="./assets/modding-lmc.png" /> |
+| :---------------------------------------------------------------------------------: |
+
+When you are ready to share your mod it must be shipped as a zip file that follows a strict folder structure.
+
+You can use the modding CLI tool to create the mod folder structure for you. Go to the [latest releases](https://github.com/playliga/mods/releases) page of the modding repository and download `lmc.exe`.
+
+Once downloaded, double-click the executable and run through the prompts. It will create the expected folder structure for your mod.
+
+> [!NOTE]
+> You'll see a warning when downloading or installing the CLI tool because it does not have a signing certificate.
+> To install, click on `More Info` and `Install Anyway`.
+
 ## File Structure
 
-If you would like to share your mod with other users your mod must be shipped as a zip file that contains a strict follow structure.
+Each mod should be shipped as a zip file that follows a strict folder structure.
 
-Use the following mod as an example of what your mod file structure should look like:
-
-- https://github.com/playliga/mods/tree/main/custom/retro-strike
+- [Example Structure](https://github.com/playliga/mods/tree/main/custom/retro-strike)
 
 ```
 mod-name.zip
@@ -1191,7 +1202,7 @@ mod-name.zip
         └── metadata.json
 ```
 
-## Metadata JSON File
+### Metadata File
 
 The metadata JSON file must be contained within the `mod-name/custom/metadata.json` folder and is used by the app to define your mod.
 
