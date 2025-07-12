@@ -1,3 +1,9 @@
+# FACEIT Client Anti-cheat
+
+The app is not able to launch CS2 properly when the FACEIT anti-cheat client is running due to permission issues.
+
+Please close out the anti-cheat client before attempting to play any matches with the app.
+
 # CS2 Cannot Join Matchmaking
 
 | <img width="100%" height="auto" alt="cs2 vac" src="./assets/troubleshooting-vac.png" /> |
@@ -21,6 +27,12 @@ Open up the dev console (`~`) and type in the following command.
 ```bash
 exec liga-bots
 ```
+
+# CS2 Ready Up Not Working
+
+If you type `.ready` and the match is not starting, you may need to install [Visual Studio Redistributables](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+This is a dependency of [CounterStrikeSharp](https://docs.cssharp.dev/) which is what the app uses to manage the state of the matches.
 
 # Game Not Detected
 
