@@ -1177,22 +1177,30 @@ WHERE
 | <img width="100%" height="auto" alt="modding cli" src="./assets/modding-lmc.png" /> |
 | :---------------------------------------------------------------------------------: |
 
-When you are ready to share your mod it must be shipped as a zip file that follows a strict folder structure. There is a convenience CLI tool that can be [downloaded](https://github.com/playliga/mods/releases) that creates the folder structure for you.
+When you're ready to share your mod, it must be packaged as a `.zip` file with a **specific folder structure**. To simplify this process, there is a command-line tool that bootstraps everything for you.
 
-Download `lmc.exe` and double-click the executable and run through the prompts. It will create the expected folder structure for your mod.
+You can [download the tool here](https://github.com/playliga/mods/releases).
+
+## Bootstrapping
+
+1. Download the file named `lmc.exe`.
+2. Double-click to run the executable.
+3. Follow the on-screen prompts—the tool will automatically generate the correct folder structure for your mod.
 
 > [!NOTE]
-> You'll see a warning when downloading or installing the CLI tool because it does not have a signing certificate.
+> Windows may display a security warning because the tool is **not code-signed**.
 >
 > To install, click on `More Info` and `Run Anyway`.
 
 ## File Structure
 
-Each mod should be shipped as a zip file that follows a strict folder structure.
+- The name of the root folder inside the `.zip` file must match the name of the `.zip` file.
+- The metadata JSON file contains mod metadata like title, version, and author.
+- The root save file is located in `saves/save_0.db`.
 
-- [Example Structure](https://github.com/playliga/mods/tree/main/custom/retro-strike)
+You can view a real example [here](https://github.com/playliga/mods/tree/main/custom/retro-strike).
 
-```
+```txt
 mod-name.zip
 └── mod-name/
     └── custom/
@@ -1203,7 +1211,12 @@ mod-name.zip
 
 ### Metadata File
 
-The metadata JSON file must be contained within the `mod-name/custom/metadata.json` folder and is used by the app to define your mod.
+The metadata JSON file must be contained within the `mod-name/custom/metadata.json` folder and is used by the app to identify and display your mod correctly.
+
+- **name**: The display name of your mod.
+- **version**: The semantic version string (e.g.: `1.0.0`, `0.3.2-beta.1`).
+- **author**: Your name or handle.
+- **description**: A short description of what your mod does.
 
 ```json
 {
