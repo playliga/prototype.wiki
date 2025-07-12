@@ -1195,9 +1195,9 @@ You can [download the tool here](https://github.com/playliga/mods/releases).
 ## File Structure
 
 - The name of the `.zip` file must be the name of your mod.
-- The name of the root folder inside the `.zip` file must be the `custom` folder.
+- The name of the root folder inside the `.zip` file must be called `custom`.
 - The metadata JSON file contains mod metadata like title, version, and author.
-- The root save file is located in `saves/save_0.db`.
+- The root save file is located in `custom/saves/save_0.db`.
 
 You can view a real example [here](https://github.com/playliga/mods/tree/main/custom/retro-strike).
 
