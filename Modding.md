@@ -1194,7 +1194,8 @@ You can [download the tool here](https://github.com/playliga/mods/releases).
 
 ## File Structure
 
-- The name of the root folder inside the `.zip` file must match the name of the `.zip` file.
+- The name of the `.zip` file must be the name of your mod.
+- The name of the root folder inside the `.zip` file must be the `custom` folder.
 - The metadata JSON file contains mod metadata like title, version, and author.
 - The root save file is located in `saves/save_0.db`.
 
@@ -1202,16 +1203,15 @@ You can view a real example [here](https://github.com/playliga/mods/tree/main/cu
 
 ```txt
 mod-name.zip
-└── mod-name/
-    └── custom/
-        └── saves/
-            └── save_0.db
-        └── metadata.json
+└── custom/
+    └── saves/
+        └── save_0.db
+    └── metadata.json
 ```
 
 ### Metadata File
 
-The metadata JSON file must be contained within the `mod-name/custom/metadata.json` folder and is used by the app to identify and display your mod correctly.
+The metadata JSON file must be contained within the `custom/metadata.json` folder and is used by the app to identify and display your mod correctly.
 
 - **name**: The display name of your mod.
 - **version**: The semantic version string (e.g.: `1.0.0`, `0.3.2-beta.1`).
