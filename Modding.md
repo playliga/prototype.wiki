@@ -1172,7 +1172,7 @@ WHERE
   </tbody>
 </table>
 
-# Publishing
+# Packaging
 
 | <img width="100%" height="auto" alt="modding cli" src="./assets/modding-lmc.png" /> |
 | :---------------------------------------------------------------------------------: |
@@ -1226,3 +1226,10 @@ The metadata JSON file must be contained within the `custom/metadata.json` folde
   "description": "MOD DESCRIPTION"
 }
 ```
+
+## Publishing
+
+You can publish your mod in two ways:
+
+1. Fork the [modding repository](https://github.com/playliga/mods) and open up a pull request with your mod added to the `custom` folder inside this repo.
+2. Upload the `.zip` file to `#mod-releases` in our [discord server](https://discord.gg/ZaEwHfDD5N).
