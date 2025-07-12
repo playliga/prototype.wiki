@@ -1171,3 +1171,35 @@ WHERE
     </tr>
   </tbody>
 </table>
+
+# Publishing
+
+## File Structure
+
+If you would like to share your mod with other users your mod must be shipped as a zip file that contains a strict follow structure.
+
+Use the following mod as an example of what your mod file structure should look like:
+
+- https://github.com/playliga/mods/tree/main/custom/retro-strike
+
+```
+mod-name.zip
+└── mod-name/
+    └── custom/
+        └── saves/
+            └── save_0.db
+        └── metadata.json
+```
+
+## Metadata JSON File
+
+The metadata JSON file must be contained within the `mod-name/custom/metadata.json` folder and is used by the app to define your mod.
+
+```json
+{
+  "name": "MOD NAME",
+  "version": "0.0.1",
+  "author": "YOUR NAME",
+  "description": "MOD DESCRIPTION"
+}
+```
