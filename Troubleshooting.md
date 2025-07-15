@@ -42,6 +42,33 @@ However, Steam may not immediately recognize newly installed games. To resolve t
 
 Alternatively, it's possible to manually specify the path to Steam and your game's library (if it is in another partition) from the app's settings page.
 
+# Game Not Launching
+
+There is an issue with the game plugins not being extracted properly which prevents the app from properly launching your game.
+
+Navigate to the application logs located in `%APPDATA%/LIGA Esports Manager/logs/main.log` and look for these kinds of entries.
+
+```
+[warn]  (plugins)  could not process: plugins/cs2/addons/counterstrikesharp/dotnet/shared/Microsoft.AspNetCore.App/8.0.3/Microsoft.AspNetCore.Mvc.Core.dll
+[warn]  (plugins)  could not process: plugins/cs2/addons/counterstrikesharp/dotnet/host/fxr/8.0.3/hostfxr.dll
+[warn]  (plugins)  could not process: plugins/cs2/addons/counterstrikesharp/plugins/LigaEsportsManager/LigaEsportsManager.deps.json
+[warn]  (plugins)  could not process: plugins/cs2/addons/counterstrikesharp/api/runtimes/win/lib/net8.0/System.Diagnostics.EventLog.dll
+[warn]  (plugins)  could not process: plugins/cstrike/models/de_tuscan/tuscan_shade1a.mdl
+[warn]  (plugins)  could not process: plugins/cstrike/addons/amxmodx/dlls/amxmodx_mm.dll
+[warn]  (plugins)  could not process: plugins/czero/addons/amxmodx/dlls/amxmodx_mm.dll
+[warn]  (plugins)  could not process: plugins/csgo/addons/sourcemod/translations/da/antiflood.phrases.txt
+[warn]  (plugins)  could not process: plugins/csgo/addons/sourcemod/gamedata/core.games/engine.insurgency.txt
+[warn]  (plugins)  could not process: plugins/csgo/materials/panorama/images/icons/skillgroups/skillgroup25.svg
+[warn]  (plugins)  could not process: plugins/cssource/custom/liga/botprofile.db
+[warn]  (plugins)  could not process: plugins/cssource/addons/sourcemod/scripting/funvotes/voteslay.sp
+[warn]  (plugins)  could not process: plugins/cssource/cfg/sourcemod/sm_warmode_on.cfg
+```
+
+The workaround for this issue is to navigate to `%APPDATA%/LIGA Esports Manager/plugins` and extract the plugins zip into `%APPDATA%/LIGA Esports Manager`.
+
+> [!IMPORTANT]
+> If you have `%APPDATA%/LIGA Esports Manager/plugins/plugins` then that is _incorrect_. It must be extracted into its parent folder, `%APPDATA%/LIGA Esports Manager`.
+
 # Installation has Failed
 
 | <img width="100%" height="auto" alt="cs2 vac" src="./assets/troubleshooting-install.png" /> |
