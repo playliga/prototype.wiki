@@ -1179,13 +1179,7 @@ WHERE
 
 When you're ready to share your mod, it must be packaged as a `.zip` file with a **specific folder structure**. To simplify this process, there is a command-line tool that bootstraps everything for you.
 
-You can [download the tool here](https://github.com/playliga/mods/releases).
-
-## Bootstrapping
-
-1. Download the file named `lmc.exe`.
-2. Double-click to run the executable.
-3. Follow the on-screen prompts—the tool will automatically generate the correct folder structure for your mod.
+You can [download the tool here](https://github.com/playliga/mods/releases/download/latest/liga-modding-tool.exe).
 
 > [!NOTE]
 > Windows may display a security warning because the tool is **not code-signed**.
