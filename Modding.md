@@ -1174,8 +1174,8 @@ WHERE
 
 # Packaging
 
-| <img width="100%" height="auto" alt="modding cli" src="./assets/modding-lmc.png" /> |
-| :---------------------------------------------------------------------------------: |
+| <img width="100%" height="auto" alt="modding cli" src="./assets/modding-tool.png" /> |
+| :----------------------------------------------------------------------------------: |
 
 When you're ready to share your mod, it must be packaged as a `.zip` file with a **specific folder structure**. To simplify this process, there is a command-line tool that bootstraps everything for you.
 
