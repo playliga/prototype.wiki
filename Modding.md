@@ -1193,7 +1193,7 @@ You can [download the tool here](https://github.com/playliga/mods/releases/lates
 - The metadata JSON file contains mod metadata like title, version, and author.
 - The root save file is located in `custom/saves/save_0.db`.
 
-You can view a real example [here](https://github.com/playliga/mods/tree/main/custom/retro-strike).
+You can view a real example [here](https://github.com/playliga/mods/tree/main/mods/retro-strike).
 
 ```txt
 mod-name.zip
@@ -1225,5 +1225,5 @@ The metadata JSON file must be contained within the `custom/metadata.json` folde
 
 You can publish your mod in two ways:
 
-1. Fork the [modding repository](https://github.com/playliga/mods) and open up a pull request with your mod added to the `custom` folder inside this repo.
+1. Fork the [modding repository](https://github.com/playliga/mods) and open up a pull request with your mod added to the `mods` folder inside this repo.
 2. Upload the `.zip` file to `#mod-releases` in our [discord server](https://discord.gg/ZaEwHfDD5N).
