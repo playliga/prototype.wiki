@@ -66,6 +66,8 @@ Navigate to the application logs located in `%APPDATA%/LIGA Esports Manager/logs
 
 The workaround for this issue is to navigate to `%APPDATA%/LIGA Esports Manager/plugins` and extract the plugins zip into `%APPDATA%/LIGA Esports Manager`.
 
+You can grab the latest plugins zip from [here](https://github.com/playliga/plugins/releases). It is the one named `plugins-<version>.zip`.
+
 > [!IMPORTANT]
 > If you have `%APPDATA%/LIGA Esports Manager/plugins/plugins` then that is _incorrect_. It must be extracted into its parent folder, `%APPDATA%/LIGA Esports Manager`.
 
