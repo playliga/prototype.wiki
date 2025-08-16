@@ -1,8 +1,10 @@
-[![Discord](https://img.shields.io/discord/1296858234853789826?style=for-the-badge&label=Join%20the%20Discord%20Server&link=https%3A%2F%2Fdiscord.gg%2FZaEwHfDD5N)](https://discord.gg/ZaEwHfDD5N)
+[![Discord](https://img.shields.io/discord/1296858234853789826?style=for-the-badge&label=Join%20the%20Discord%20Server&logo=discord&logoColor=white)](https://discord.gg/ZaEwHfDD5N)
+
+[![Static Badge](https://img.shields.io/badge/download-latest-salmon?style=for-the-badge&logo=mingww64)](https://playliga.gg/#/#download)
 
 The world's first Esports simulator for Counter-Strike where you can play your matches in-game or simulate them, you choose!
 
-## Features
+# Features
 
 - **All major versions of Counter-Strike are supported!**
 - The app launches Counter-Strike and connects you to a local server.
@@ -12,7 +14,7 @@ The world's first Esports simulator for Counter-Strike where you can play your m
 - As you win matches you can rise through the divisions in your league (open, intermediate, main, advanced, invite).
 - Minors and Major competitions supported. But you'll have to qualify for these, of course!
 
-## Useful links
+# Useful links
 
 - **Website**: https://playliga.gg
 - **Download**: https://playliga.gg/#/#download
