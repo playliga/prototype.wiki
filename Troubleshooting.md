@@ -13,6 +13,12 @@ This issue is usually caused by quitting out of CS2 before finishing your matche
 
 The simple fix is to revalidate your files and you'll be able to join matchmaking again.
 
+# CAppSystemDict:Unable to create interface Source2ServerConfig001 from server (Dependency of application)
+
+This is the same issue as [CS2 Cannot Join Matchmaking](#cs2-cannot-join-matchmaking).
+
+The fix is to revalidate your files and you'll be able to join matchmaking again.
+
 # CS2 Missing Bots
 
 | <img width="100%" height="auto" alt="cs2 bots" src="./assets/troubleshooting-bots.png" /> |
