@@ -84,7 +84,21 @@ Once you're happy with the changes, click on "Apply" and then "Write Changes".
 
 # Player Names
 
-TBD
+Launch SQLite Browser and open up the save of your choosing.
+
+Once the database loads, click on the "Browse Data" tab and switch to the "Player" table by using the "Table" dropdown.
+
+| <img width="100%" height="auto" alt="modding players table" src="./assets/modding-players.png" /> |
+| :-----------------------------------------------------------------------------------------------: |
+
+This will give you a table view of the player's tabular data.
+
+To change a player's name, double click on the name field to open up the editor and change their name.
+
+Once you're happy with the changes, click on "Apply" and then "Write Changes".
+
+| <img width="100%" height="auto" alt="modding players table" src="./assets/modding-players-save.png" /> |
+| :----------------------------------------------------------------------------------------------------: |
 
 # Team Logos
 
