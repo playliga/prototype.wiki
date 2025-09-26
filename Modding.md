@@ -127,6 +127,33 @@ custom://blazonry/compLexity.svg
 
 Once you're happy with the changes, click on "Apply" and then "Write Changes".
 
+# Player Avatars
+
+Adding custom player avatars works very much the same way as modding the team logos.
+
+The first thing to do is to create an "avatars" folder within the app's "custom" folder.
+
+Run the following in a PowerShell terminal window.
+
+```powershell
+cd $env:APPDATA'\LIGA Esports Manager'
+mkdir custom\avatars
+```
+
+Now place your custom player avatars within the `custom\avatars` folder.
+
+Launch SQLite Browser and open up the custom save created in the [previous step](#modifying-the-correct-save).
+
+Once the database loads, click on the "Browse Data" tab and switch to the "Player" table by using the "Table" dropdown.
+
+To change a player's logo, double click on the avatar field to open up the editor and change the path to your custom avatar:
+
+```bash
+custom://avatars/apEX.png
+```
+
+Once you're happy with the changes, click on "Apply" and then "Write Changes".
+
 # Federations
 
 In LIGA Esports Manager every team is part of one of two federations.
