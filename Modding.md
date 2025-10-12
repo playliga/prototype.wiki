@@ -158,7 +158,9 @@ Once you're happy with the changes, click on "Apply" and then "Write Changes".
 
 Launch SQLite Browser and open up the save of your choosing.
 
-Once the database loads, click on the "Browse Data" tab and switch to the "GameVersion" table by using the "Table" dropdown. This will list the IDs of the game you would like to customize the map pool for. For example, let's add `de_cache` to CS2. Using the table below, you can see that CS2's game version ID is `2`.
+Once the database loads, click on the "Browse Data" tab and switch to the "GameVersion" table by using the "Table" dropdown. This will list the IDs of the game you would like to customize the map pool for.
+
+For example, let's add `de_cache` to CS2. Using the table below, you can see that CS2's game version ID is `2`.
 
 | <img width="100%" height="auto" alt="map pool - game version" src="./assets/modding-maps-game.png" /> |
 | :---------------------------------------------------------------------------------------------------: |
