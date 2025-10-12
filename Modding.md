@@ -154,6 +154,32 @@ custom://avatars/apEX.png
 
 Once you're happy with the changes, click on "Apply" and then "Write Changes".
 
+# Map Pool
+
+Launch SQLite Browser and open up the save of your choosing.
+
+Once the database loads, click on the "Browse Data" tab and switch to the "GameVersion" table by using the "Table" dropdown. This will list the IDs of the game you would like to customize the map pool for. For example, let's add `de_cache` to CS2. Using the table below, you can see that CS2's game version ID is `2`.
+
+| <img width="100%" height="auto" alt="map pool - game version" src="./assets/modding-maps-game.png" /> |
+| :---------------------------------------------------------------------------------------------------: |
+
+Now switch over to the "GameMap" table and grab the ID of the map you would like to add. In this example, you want `de_cache` which is `3`.
+
+| <img width="100%" height="auto" alt="map pool - game map" src="./assets/modding-maps-map.png" /> |
+| :----------------------------------------------------------------------------------------------: |
+
+Finally, you're ready to add `de_cache` to CS2. Switch over to the "MapPool" table and click "Insert a new record in the current table".
+
+| <img width="100%" height="auto" alt="map pool - insert" src="./assets/modding-maps-insert.png" /> |
+| :-----------------------------------------------------------------------------------------------: |
+
+In the modal that opens up, you only need to insert the `gameMapId` and `gameVersionId` values which are `3` and `2`, respectively.
+
+| <img width="100%" height="auto" alt="map pool - insert 2" src="./assets/modding-maps-insert-2.png" /> |
+| :---------------------------------------------------------------------------------------------------: |
+
+Keep in mind that these values will differ depending on your use-case.
+
 # Federations
 
 In LIGA Esports Manager every team is part of one of two federations.
