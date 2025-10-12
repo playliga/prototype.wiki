@@ -178,7 +178,11 @@ In the modal that opens up, you only need to insert the `gameMapId` and `gameVer
 | <img width="100%" height="auto" alt="map pool - insert 2" src="./assets/modding-maps-insert-2.png" /> |
 | :---------------------------------------------------------------------------------------------------: |
 
-Keep in mind that these values will differ depending on your use-case.
+Once you're happy with the changes, click on "Apply" and then "Write Changes".
+
+The final step is to place the actual map files in the plugins directory that the application uses to load custom maps into Counter-Strike.
+
+Open up a folder to `%APPDATA%\LIGA Esports Manager\plugins` and place the maps in their appropriate game folder.
 
 # Federations
 
