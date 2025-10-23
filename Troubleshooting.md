@@ -40,6 +40,15 @@ If you type `.ready` and the match is not starting, you may need to install [Vis
 
 This is a dependency of [CounterStrikeSharp](https://docs.cssharp.dev/) which is what the app uses to manage the state of the matches.
 
+# CS2 Bots Buying Wrong Weapons
+
+It has been noted that in CS2 the bots, even when they have enough money, do not buy proper weapons
+like the m4 or m4a1s. Instead they buy other guns like the famas.
+
+This is a known issue with the game due to the way the loadout system affects bots. So even with the
+bot profile explicitly configured with the proper weapon priority, it is still not respected by the
+bots.
+
 # Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
