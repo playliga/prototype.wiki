@@ -106,3 +106,31 @@ Unfortunately, the only workaround is to delete the career and start a new one.
 There are known issues launching Counter-Strike from within the app on this version of Windows.
 
 Due to this compatibility issue, this Windows version is not supported.
+
+# Counter-Strike Game Session Error: EFILENAME
+
+| <img width="100%" height="auto" alt="efilename" src="./assets/troubleshooting-efilename.png" /> |
+| :---------------------------------------------------------------------------------------------: |
+
+This particular error usually occurs because the app was not able to find the log file for your server's current session.
+
+Double check that there is a `logs` directory in your Counter-Strike folder. For example, CS2's log folder structure should look like the below file tree.
+
+```
+steamapps/
+├─ common/
+│  ├─ Counter-Strike Global Offensive/
+│  │  ├─ game/
+│  │  │  ├─ csgo/
+│  │  │  │  ├─ logs/
+│  │  │  │  │  ├─ 2025_11_25_120302.log
+```
+
+Ensure that the following variables are not being overridden in your configuration either via `autoexec.cfg` or command-line arguments.
+
+- `log on`
+- `sv_logsdir logs`
+- `sv_logfile 1`
+- `sv_logflush 1`
+- `sv_log_onefile 0`
+- `mp_logdetail 3`
