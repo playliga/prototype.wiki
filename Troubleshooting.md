@@ -49,6 +49,18 @@ This is a known issue with the game due to the way the loadout system affects bo
 bot profile explicitly configured with the proper weapon priority, it is still not respected by the
 bots.
 
+# CS2 Workshop Maps Broken
+
+If your workshop maps are broken it may be due to the app not properly cleaning up after itself.
+
+You can fix the issue by cleaning out the contents of your `listenserver.cfg` found in `/path/to/Steam/steamapps/common/Counter-Strike Global Offensive/game/csgo/cfg`.
+
+Alternatively, you can run the following command in Powershell, making sure to replace the path with the correct one pointing to your Counter-Strike installation.
+
+```powershell
+Clear-Content -Path "C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\listenserver.cfg"
+```
+
 # Game Not Detected
 
 The app automatically detects the path to Steam and your installed games as reported by Steam.
@@ -134,3 +146,17 @@ Ensure that the following variables are not being overridden in your configurati
 - `sv_logflush 1`
 - `sv_log_onefile 0`
 - `mp_logdetail 3`
+
+# Counter-Strike Game Session Error: RCON
+
+| <img width="100%" height="auto" alt="rcon" src="./assets/troubleshooting-rcon.png" /> |
+| :-----------------------------------------------------------------------------------: |
+
+This error occurs because the app was not able to establish an RCON connection with your listenserver.
+
+A possible workaround is passing in `+ip <your_local_ip>` in the launch options section under the app's settings.
+
+> [!TIP]
+> Your local IP address can be found by typing `ipconfig` in your Windows terminal or CMD.
+
+Additionally, please ensure that Counter-Strike doesn't have any firewall rules preventing local connections to it.
