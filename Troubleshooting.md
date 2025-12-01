@@ -119,14 +119,19 @@ There are known issues launching Counter-Strike from within the app on this vers
 
 Due to this compatibility issue, this Windows version is not supported.
 
-# Counter-Strike Game Session Error: EFILENAME
+# Counter-Strike Game Session Error: Could not find log file
 
-| <img width="100%" height="auto" alt="efilename" src="./assets/troubleshooting-efilename.png" /> |
-| :---------------------------------------------------------------------------------------------: |
+| <img width="100%" height="auto" alt="logs001" src="./assets/troubleshooting-logs.png" /> |
+| :--------------------------------------------------------------------------------------: |
 
-This particular error usually occurs because the app was not able to find the log file for your server's current session.
+After launching Counter-Strike, the app will wait for the game to create a new log file.
 
-Double check that there is a `logs` directory in your Counter-Strike folder. For example, CS2's log folder structure should look like the below file tree.
+Usually, this happens in under a minute but if you are sporadically running into this error you can try increasing the "Game Launch Timeout" option in the app settings (`Ctrl+,`).
+
+| <img width="100%" height="auto" alt="logs002" src="./assets/troubleshooting-logs-setting.png" /> |
+| :----------------------------------------------------------------------------------------------: |
+
+If you continue running into this issue, double check that Counter-Strike is creating a log file as expected. For example, this is how CS2's log folder structure should look like.
 
 ```
 steamapps/
@@ -138,7 +143,7 @@ steamapps/
 │  │  │  │  │  ├─ 2025_11_25_120302.log
 ```
 
-Ensure that the following variables are not being overridden in your configuration either via `autoexec.cfg` or command-line arguments.
+Lastly, please ensure that the following cvars are not being overridden in your configuration either via `autoexec.cfg` or command-line arguments.
 
 - `log on`
 - `sv_logsdir logs`
@@ -146,17 +151,3 @@ Ensure that the following variables are not being overridden in your configurati
 - `sv_logflush 1`
 - `sv_log_onefile 0`
 - `mp_logdetail 3`
-
-# Counter-Strike Game Session Error: RCON
-
-| <img width="100%" height="auto" alt="rcon" src="./assets/troubleshooting-rcon.png" /> |
-| :-----------------------------------------------------------------------------------: |
-
-This error occurs because the app was not able to establish an RCON connection with your listenserver.
-
-A possible workaround is passing in `+ip <your_local_ip>` in the launch options section under the app's settings.
-
-> [!TIP]
-> Your local IP address can be found by typing `ipconfig` in your Windows terminal or CMD.
-
-Additionally, please ensure that Counter-Strike doesn't have any firewall rules preventing local connections to it.
