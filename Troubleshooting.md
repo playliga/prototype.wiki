@@ -151,3 +151,14 @@ Lastly, please ensure that the following cvars are not being overridden in your 
 - `sv_logflush 1`
 - `sv_log_onefile 0`
 - `mp_logdetail 3`
+
+# CSGO Black Screen Then Crash
+
+> [!IMPORTANT]
+> If you did not have developer console enabled in settings prior to your game breaking, you will also need to add `-console` to your game launch options from the application settings.
+
+If you are experiencing issues with CS:GO where it launches with a black screen and then suddenly closes try the following workaround.
+
+1. Open `/path/to/Steam/steamapps/common/Counter-Strike Global Offensive/csgo/panorama` in file explorer.
+
+2. Rename the `videos` folder to `videos.bak`.
