@@ -162,3 +162,17 @@ If you are experiencing issues with CS:GO where it launches with a black screen 
 1. Open `/path/to/Steam/steamapps/common/Counter-Strike Global Offensive/csgo/panorama` in file explorer.
 
 2. Rename the `videos` folder to `videos.bak`.
+
+# Bot Prefix in Scoreboard
+
+There is a localization issue where the app will fail to patch the scoreboard and remove the `BOT` prefix from the bot names.
+
+If you are running into this you can do the following to patch it yourself:
+
+1. Open `/path/to/Steam/steamapps/common/Counter-Strike Global Offensive/csgo/resource/csgo_<language>.txt` in notepad.
+
+2. Locate `SFUI_bot_decorated_name` and change `"BOT %s1"` to `"%s1"`.
+
+3. Locate `SFUI_scoreboard_lbl_bot` and change its value to `"5"`.
+
+4. Save your changes and exit.
