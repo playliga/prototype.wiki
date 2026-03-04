@@ -1,6 +1,6 @@
 # Overview
 
-This serves a guide to outline tournament progression and how teams are invited to the latter stages of the Electronic Sports Circuit and Electronic Sports World cup tournaments.
+This guide outlines tournament progression and how teams are invited to the latter stages of the Electronic Sports Circuit and Electronic Sports World Cup tournaments.
 
 ```mermaid
 flowchart TD;
