@@ -14,15 +14,15 @@ flowchart TD;
     ESL_Prem_5_8["Premier Division (5th-8th)"]
     ESL_Prem_1_4["Premier Division (1st-4th)"]
 
-    ESC_Open["Open Qualifiers (1st-2nd)"]
-    ESC_Closed["Closed Qualifiers (1st)"]
-    ESC_Finals["Qualifier Finals (1st-2nd)"]
-    ESC_Finals_Playoffs["Qualifier Playoffs (1st-4th)"]
+    ESC_Open["Qualifiers / Open (1st-2nd)"]
+    ESC_Closed["Qualifiers / Closed (1st)"]
+    ESC_Finals["Qualifiers / Finals (1st-2nd)"]
+    ESC_Finals_Playoffs["Qualifiers / Playoffs (1st-4th)"]
 
-    ESWC_Challengers["Major Challengers Stage (1st-2nd)"]
-    ESWC_Legends["Major Legends Stage (1st-2nd)"]
-    ESWC_Champions["Major Champions Stage (1st-2nd)"]
-    ESWC_Playoffs["Major Playoffs"]
+    ESWC_Challengers["Major / Challengers (1st-2nd)"]
+    ESWC_Legends["Major / Legends (1st-2nd)"]
+    ESWC_Champions["Major / Champions (1st-2nd)"]
+    ESWC_Playoffs["Major / Playoffs"]
 
     ESL_Open --> ESC_Open
     ESL_Intermediate --> ESC_Open
