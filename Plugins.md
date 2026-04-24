@@ -7,7 +7,7 @@ LIGA Esports Manager uses the concept of [plugins](https://github.com/playliga/p
 
 As long as a plugin doesn't explicitly conflict with the app's own match management plugin, it should be installable like any other AMX Mod X or SourceMod plugin.
 
-## CSGO Better Bots
+# CSGO Better Bots
 
 Currently, the app ships with a forked version of [CSGOBetterBots](https://github.com/manicogaming/CSGOBetterBots) but if you would like to use the _full_ version with all the bells and whistles, read on.
 
@@ -22,7 +22,7 @@ Each plugin listed below should be placed in:
 - [SteamID Converter](https://forums.alliedmods.net/showthread.php?t=333459)
 - [REST in Pawn](https://github.com/ErikMinekus/sm-ripext/releases/)
 
-## CS2 Bot Improver
+# CS2 Bot Improver
 
 | <img width="100%" height="auto" alt="logs001" src="./assets/plugins-cs2-bot-improver.png" /> |
 | :------------------------------------------------------------------------------------------: |
