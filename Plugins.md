@@ -29,7 +29,7 @@ Each plugin listed below should be placed in:
 
 Another great initiative that drastically improves bot behaviors for CS2 is [CS2-Bot-Improver](https://github.com/ed0ard/CS2-Bot-Improver).
 
-This is a plugin for [CounterStrikeSharp](https://docs.cssharp.dev/) which is a plugin management platform for CS2, much like SourceMod for CSGO and CS:S.
+This is a plugin for [CounterStrikeSharp](https://docs.cssharp.dev/) which is server side modding framework for CS2, much like SourceMod for `CSGO` and `CS:S`.
 
 1. Download the latest [CS2-Bot-Improver release](https://github.com/ed0ard/CS2-Bot-Improver/releases/latest/download/CS2BotImprover.zip).
 
