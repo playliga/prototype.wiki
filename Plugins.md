@@ -24,11 +24,11 @@ Each plugin listed below should be placed in:
 
 # CS2 Bot Improver
 
-| <img width="100%" height="auto" alt="logs001" src="./assets/plugins-cs2-bot-improver.png" /> |
-| :------------------------------------------------------------------------------------------: |
-
 > [!NOTE]
 > Integration with this plugin is still in-progress so some unexpected errors or behaviors may be observed.
+
+| <img width="100%" height="auto" alt="logs001" src="./assets/plugins-cs2-bot-improver.png" /> |
+| :------------------------------------------------------------------------------------------: |
 
 Another great initiative that drastically improves bot behaviors for CS2 is [CS2-Bot-Improver](https://github.com/ed0ard/CS2-Bot-Improver).
 
