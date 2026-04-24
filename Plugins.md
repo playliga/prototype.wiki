@@ -27,6 +27,9 @@ Each plugin listed below should be placed in:
 | <img width="100%" height="auto" alt="logs001" src="./assets/plugins-cs2-bot-improver.png" /> |
 | :------------------------------------------------------------------------------------------: |
 
+> [!NOTE]
+> Integration with this plugin is still in-progress so some unexpected errors or behaviors may be observed.
+
 Another great initiative that drastically improves bot behaviors for CS2 is [CS2-Bot-Improver](https://github.com/ed0ard/CS2-Bot-Improver).
 
 This is a plugin for [CounterStrikeSharp](https://docs.cssharp.dev/) which is server side modding framework for CS2, much like SourceMod for `CSGO` and `CS:S`.
