@@ -176,3 +176,16 @@ If you are running into this you can do the following to patch it yourself:
 3. Locate `SFUI_scoreboard_lbl_bot` and change its value to `"5"`.
 
 4. Save your changes and exit.
+
+# Application Downgrades
+
+If you notice that your application has downgraded, the auto-updater tool that the app uses my be picking the wrong version.
+
+1. Close the application.
+
+2. Open `%LOCALAPPDATA%\liga`.
+
+3. Delete all older version folders as shown below.
+
+| <img width="100%" height="auto" alt="versions" src="./assets/troubleshooting-versions.png" /> |
+| :-------------------------------------------------------------------------------------------: |
