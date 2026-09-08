@@ -39,3 +39,7 @@ This is a plugin for [CounterStrikeSharp](https://docs.cssharp.dev/) which is se
 2. Extract _only_ the `addons` folder into `%APPDATA%/LIGA Esports Manager/plugins/cs2`.
 
 3. Make sure to click **Skip these files** when prompted.
+
+4. Navigate to `%APPDATA%/LIGA Esports Manager/plugins/cs2/addons/counterstrikesharp/plugins`.
+
+5. Rename `BotRandomizer` to `BotRandomizer_disabled`.
