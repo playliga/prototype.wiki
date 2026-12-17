@@ -4,7 +4,7 @@
     <a href="https://playliga.gg/#/#download"><img src="https://img.shields.io/badge/download-latest-salmon?style=for-the-badge&logo=github" /></a>
     <a href="https://github.com/playliga/prototype/milestones"><img src="https://img.shields.io/badge/view_the-roadmap-blue?style=for-the-badge&logo=rocket&logoColor=white" /></a>
   </p>
-  <p>The world's first Esports simulator for Counter-Strike where you can play your matches in-game or simulate them, you choose!</p>
+  <p>The world's first Counter-Strike esports simulator that lets you play matches in CS and automatically records the results!</p>
   <img src="https://raw.githubusercontent.com/playliga/.github/refs/heads/main/assets/exhibition.png" />
 </div>
 
